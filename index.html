@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Delia Crăciun">
+    <meta name="description" content="Kokyū Studio – un spațiu dedicat echilibrului, mișcării și relaxării. Descoperă armonia dintre corp și minte într-un ambient calm și primitor.">
+    <meta name="keywords" content="Kokyū Studio, yoga, pilates, fitness, relaxare, wellness, echilibru, mișcare">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <title>Kokyū Studio</title>
+     <style>
+           .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            width: 32px;
+            height: 32px;
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 50%;
+            background-size: 50%;
+        }
+
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: 8%;
+        }
+        .carousel-item img {
+            height: 520px;
+            object-fit: cover;
+            object-position: center 20%;
+        }
+
+                .caseta-hero {
+            background-color: rgba(0, 0, 0, 0.6);
+            color: #ffffff;
+            border-radius: 12px;
+            padding: 18px 22px;
+            max-width: 380px;
+            left: 8%;
+            right: auto;
+            top: auto;
+            bottom: 40px;
+        }
+
+        .caseta-hero h1 {
+            font-size: 1.6rem;
+            line-height: 1.15;
+            margin-bottom: 8px;
+        }
+
+        .caseta-hero p {
+            font-size: 0.95rem;
+            margin-bottom: 10px;
+        }
+
+        .caseta-hero .eticheta {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            margin-bottom: 4px;
+        }
+
+        .caseta-hero .btn {
+            font-size: 0.9rem;
+            padding: 6px 18px;
+        }
+        @media (max-width: 768px) {
+            .caseta-hero {
+                left: 5%;
+                right: 5%;
+                top: 20px;
+                padding: 18px;
+            }
+            .caseta-hero h1 {
+                font-size: 1.5rem;
+            }
+        }
+         .btn-buton {
+            background-color: #f1af90;
+            color: #ffffff;
+            border: none;
+        }
+
+        .btn-buton:hover {
+            background-color: #b97d5a;
+            color: #ffffff;
+        }
+                .poza-despre img {
+            object-position: left bottom;
+        }
+              
+                #clase .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+                #clase {
+            background-color: #f9e5de;
+        }
+                .colaj {
+            height: 600px;
+        }
+
+        .poza-arcada {
+            width: 66%;
+            height: 520px;
+            border-radius: 999px 999px 24px 24px;
+            object-position: center top;
+        }
+
+        .poza-cerc {
+            width: 230px;
+            height: 230px;
+        }
+
+        .cerc-decor {
+            left: 40px;
+            top: 60px;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            border: 2px dashed #CAD8C6;
+        }
+
+        @media (max-width: 576px) {
+            .colaj {
+                height: 460px;
+            }
+            .poza-arcada {
+                height: 400px;
+            }
+            .poza-cerc {
+                width: 150px;
+                height: 150px;
+            }
+        }
+           
+                #program {
+            background-color: #f3ddd5;
+        }
+                   @media (min-width: 992px) {
+            .navbar-nav .nav-item + .nav-item {
+                border-left: 2px solid #1F2A5C;
+                margin-left: 6px;
+                padding-left: 6px;
+            }    
+        }
+:root {
+  --verde: #0f8f8a;
+  --coral: #d4684f;
+  --fundal: #fffaf7;
+  --text: #2b2b2b;
+  --text-soft: #5a5a5a;
+  --linie: #ecd9d0;
+}
+
+body {
+  font-family: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.sectiune {
+  background-color: var(--fundal);
+  color: var(--text);
+}
+
+.despre-noi__supratitlu {
+  color: var(--verde);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+}
+
+.titlu-sectiune {
+  font-size: 2.4rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.linie-titlu {
+  width: 56px;
+  height: 3px;
+  background-color: var(--verde);
+  border-radius: 2px;
+}
+
+.bloc-info {
+  background: #fff;
+  border: 1px solid var(--linie);
+  border-top-width: 4px;
+  padding: 1.25rem;
+}
+
+.bloc-info i { font-size: 1.8rem; }
+
+.bloc-info h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+
+.bloc-info p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-soft);
+  margin-bottom: 0;
+}
+
+.bloc-info--verde { border-top-color: var(--verde); }
+.bloc-info--verde i { color: var(--verde); }
+
+.bloc-info--coral { border-top-color: #e8907a; }
+.bloc-info--coral i { color: var(--coral); }
+
+.poza-yoga {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+}
+
+.insigna {
+  background: #fff;
+  color: #085041;
+  border: 1px solid var(--linie);
+  border-radius: 999px;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.insigna--plina {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: #fff;
+}
+
+.insigna-grup  { left: 12px; bottom: 16px; }
+.insigna-proba { right: 12px; top: 12px; }
+       
+#filosofie .row > .col-lg-6:last-child > p:nth-child(1) {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  color: #0f8f8a;
+}
+
+#filosofie .row > .col-lg-6:last-child > h2 {
+  font-size: 2.2rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+#filosofie .row > .col-lg-6:last-child > p:nth-child(3) {
+  font-size: 1.1rem;
+  line-height: 1.75;
+}
+#filosofie .row > .col-lg-6:last-child > p:nth-child(3)::first-letter {
+  float: left;
+  font-size: 3.4rem;
+  line-height: 0.9;
+  font-weight: 500;
+  color: #0f8f8a;
+  padding: 4px 8px 0 0;
+}
+
+#filosofie .row > .col-lg-6:last-child > h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-top: 1px solid #ecd9d0;
+  padding-top: 1.5rem;
+  margin-bottom: 0.4rem;
+}
+#filosofie .row > .col-lg-6:last-child > h3::before {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 3px;
+  background: #e8907a;
+  margin-bottom: 0.5rem;
+}
+
+#filosofie .row > .col-lg-6:last-child > p:nth-child(5),
+#filosofie .row > .col-lg-6:last-child > p:nth-child(7),
+#filosofie .row > .col-lg-6:last-child > p:nth-child(9) {
+  font-size: 0.97rem;
+  line-height: 1.75;
+  color: #5a5a5a;
+}
+
+#filosofie .row > .col-lg-6:last-child > h3:nth-child(8) {
+  background: #fdf0ea;
+  border-top: 0;
+  border-left: 4px solid #0f8f8a;
+  padding: 1rem 1.15rem 0;
+  margin-bottom: 0;
+  color: #712b13;
+}
+#filosofie .row > .col-lg-6:last-child > h3:nth-child(8)::before {
+  display: none;
+}
+#filosofie .row > .col-lg-6:last-child > p:nth-child(9) {
+  background: #fdf0ea;
+  border-left: 4px solid #0f8f8a;
+  padding: 0.4rem 1.15rem 1rem;
+  margin-top: 0;
+}
+.navbar {
+  background-color: #f8d7cc !important;
+  border-bottom: 3px solid #e8907a;
+}
+.navbar-brand img {
+  height: 44px;
+  width: 44px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 50%;
+  padding: 5px;
+}
+.navbar-nav .nav-item + .nav-item {
+  border-left: 0;
+  margin-left: 0;
+  padding-left: 0;
+}
+.navbar .navbar-nav .nav-link {
+  color: #2b2b2b;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.navbar .navbar-nav .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.65);
+  color: #2b2b2b;
+}
+.navbar .navbar-nav .nav-link.active {
+  color: #0f8f8a;
+  font-weight: 700;
+  border-radius: 0;
+  border-bottom: 2px solid #0f8f8a;
+  background-color: transparent;
+}
+.navbar .navbar-nav .nav-item:last-child .nav-link,
+.navbar .navbar-nav .nav-item:last-child .nav-link.active {
+  background-color: #0f8f8a;
+  color: #ffffff;
+  border-radius: 999px;
+  border-bottom: 0;
+  padding: 0.45rem 1.1rem;
+  margin-left: 0.5rem;
+}
+.navbar .navbar-nav .nav-item:last-child .nav-link:hover {
+  background-color: #0b7a76;
+  color: #ffffff;
+}
+.navbar-toggler {
+  border-color: rgba(43, 43, 43, 0.4);
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2843, 43, 43, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    padding-bottom: 0.5rem;
+  }
+  .navbar .navbar-nav .nav-link,
+  .navbar .navbar-nav .nav-link.active {
+    border-radius: 0;
+    border-bottom: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.15);
+    padding: 0.65rem 0;
+  }
+  .navbar .navbar-nav .nav-item:last-child .nav-link,
+  .navbar .navbar-nav .nav-item:last-child .nav-link.active {
+    background-color: transparent;
+    color: #2b2b2b;
+    border-radius: 0;
+    margin-left: 0;
+    padding: 0.65rem 0;
+  }
+}
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 420px;
+  }
+  .caseta-hero {
+    top: auto;
+    bottom: 24px;
+    left: 11%;
+    right: 11%;
+    max-width: none;
+    padding: 14px 16px;
+  }
+  .caseta-hero .eticheta {
+    font-size: 10px;
+  }
+  .caseta-hero h1 {
+    font-size: 1.25rem;
+    margin-bottom: 6px;
+  }
+  .caseta-hero p {
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+  }
+  .caseta-hero .btn {
+    font-size: 0.8rem;
+    padding: 4px 14px;
+  }
+}
+img {
+  max-width: 100%;
+}
+@media (max-width: 768px) {
+  #caruselKokyu .carousel-item img {
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    object-position: center;
+  }
+  #caruselKokyu .caseta-hero {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    max-width: none;
+    margin: 0;
+    border-radius: 0;
+    background-color: #3a3a3a;
+    padding: 16px;
+  }
+  #caruselKokyu .carousel-control-prev,
+  #caruselKokyu .carousel-control-next {
+    top: 0;
+    bottom: auto;
+    height: 66.667vw;
+  }
+}
+.carousel-item img[src*="yoga-move.jpg"] {
+  object-position: center 55%;
+}
+       </style>
+       </head>
+
+
+<body>
+    
+        <nav class="navbar navbar-expand-lg sticky-top navbar-light" style="background-color:#f7d2c6;">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html"> <img src="imagini/yoga.png" alt="Logo" height="40"
+                        class="d-inline-block align-text-top me-2"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuMobil"
+                    aria-controls="meniuMobil" aria-expanded="false" aria-label="Comută navigația">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="meniuMobil">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                         <a class="navbar-brand fw-bold" href="index.html">Acasă</a>   
+                        </li>
+                        <li class="nav-item">
+                            <a class="navbar-brand fw-bold" href="#despre">Despre noi</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="navbar-brand fw-bold" href="#clase">Clasele noastre</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="navbar-brand fw-bold" href="#filosofie">Filosofia yoga</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="navbar-brand fw-bold" href="#program">Program săptămânal</a>    
+                        </li>
+                        <li class="nav-item">
+                        <a class="navbar-brand fw-bold" href="#contact">Contact</a>
+                    </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+<header id="acasa">
+        <div id="caruselKokyu" class="carousel slide">
+
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="imagini/woman-yoga.jpg" class="d-block w-100" alt="Femei care fac yoga într-o sală">
+                </div>
+                <div class="carousel-item">
+                    <img src="imagini/women-yoga.jpg" class="d-block w-100"
+                        alt="Trei femei care fac yoga pe covoare roz">
+                </div>
+                <div class="carousel-item">
+                    <img src="imagini/yoga-pair.jpg" class="d-block w-100" alt="Două femei care fac împreună o schemă de yoga">
+                </div>
+                <div class="carousel-item">
+                    <img src="imagini/yoga-class.jpg" class="d-block w-100" alt="O clasă de femei care fac yoga">
+                </div>
+                <div class="carousel-item">
+                    <img src="imagini/yoga-move.jpg" class="d-block w-100" alt="Femei care fac mișcări de yoga">
+                </div>
+            </div>
+            <div class="carousel-caption caseta-hero text-start">
+                <p class="eticheta">KOKYŪ STUDIO · CLUJ-NAPOCA</p>
+                <h1>呼吸 Kokyū – arta de a respira</h1>
+                <p>Înțelepciunea yoga din India, calmul zen din Japonia, într-un singur loc.</p>
+                <a href="#clase" class="btn btn-buton rounded-pill px-4">Vezi clasele</a>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#caruselKokyu" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#caruselKokyu" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </header>
+<section id="despre" class="sectiune py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <p class="despre-noi__supratitlu mb-1">KOKYŪ STUDIO · CLUJ-NAPOCA</p>
+      <h2 class="titlu-sectiune">Despre noi</h2>
+      <div class="linie-titlu mx-auto"></div>
+    </div>
+
+    <div class="row g-4 align-items-center">
+
+      <div class="col-12 col-lg-7">
+        <div class="row g-3">
+
+          <div class="col-12 col-md-6">
+            <article class="bloc-info bloc-info--verde h-100">
+              <i class="bi bi-people" aria-hidden="true"></i>
+              <h3>Cine suntem</h3>
+              <p>Kokyū Studio este o sală de yoga din Cluj-Napoca, creată pentru cei care vor să facă mișcare într-un mediu liniștit și primitor. Aici nu urmărim performanța, ci confortul și bunăstarea fiecăruia, iar fiecare participant lucrează în ritmul propriului corp.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <article class="bloc-info bloc-info--coral h-100">
+              <i class="bi bi-wind" aria-hidden="true"></i>
+              <h3>Povestea numelui</h3>
+              <p>„Kokyū” (呼吸) înseamnă „respirație” în limba japoneză. Am ales acest nume pentru că respirația stă la baza oricărei clase: o folosim ca punct de pornire pentru mișcare, concentrare și relaxare.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <article class="bloc-info bloc-info--coral h-100">
+              <i class="bi bi-list-check" aria-hidden="true"></i>
+              <h3>Cum lucrăm</h3>
+              <p>Clasele sunt conduse de instructori certificați, în grupuri mici, de maximum 12 persoane. Fiecare ședință are o structură clară: încălzire, partea principală și relaxare finală. Instructorii explică pozițiile pe înțelesul tuturor și oferă variante pentru diferite niveluri.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <article class="bloc-info bloc-info--verde h-100">
+              <i class="bi bi-gift" aria-hidden="true"></i>
+              <h3>Ce găsești la noi</h3>
+              <p>Saltele și accesorii pentru fiecare participant, vestiare, ceai după clasă și un program flexibil, cu ședințe dimineața și seara. Prima ședință de probă este gratuită, deci poți încerca fără nicio obligație.</p>
+            </article>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-5">
+        <div class="position-relative">
+          <img src="imagini/yoga-sunset.jpg" class="img-fluid poza-yoga" alt="Siluetă în poziția copacului, la apus, pe malul mării">
+          <span class="insigna insigna-grup position-absolute">
+            <i class="bi bi-people-fill" aria-hidden="true"></i> Maximum 12 persoane
+          </span>
+          <span class="insigna insigna--plina insigna-proba position-absolute">
+            Prima ședință gratuită
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+    <section id="clase" class="py-5">
+        <div class="container">
+
+            <h2 class="text-center mb-2">Clasele noastre</h2>
+            <p class="text-center mb-5">Alege stilul potrivit pentru tine și rezervă-ți locul.</p>
+
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                           
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="imagini/yoga-beginners.jpg" class="card-img-top object-fit-cover" style="height: 220px;" alt="Grup de persoane la o clasă liniștită de Hatha Yoga">
+                        <div class="card-header d-flex flex-wrap justify-content-between align-items-start gap-2">
+                            <div>
+                                <h3 class="h6 mb-0">Soft Hatha</h3>
+                                <small class="text-muted">(pentru începători)</small>
+                            </div>
+                            <span class="badge rounded-pill text-nowrap text-bg-success">Locuri disponibile</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text small">O clasă liniștită, bazată pe posturi fundamentale și exerciții de respirație, în care lucrezi în propriul ritm — gândită special pentru începători și pentru cei care vor o practică blândă.</p>
+                            <p class="fw-bold mb-0">60 min · 50 lei / ședință</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="imagini/morning-yoga.jpg" class="card-img-top object-fit-cover" style="height: 220px;" alt="Persoană care face o poziție de yoga într-un flow de dimineață">
+                        <div class="card-header d-flex flex-wrap justify-content-between align-items-start gap-2">
+                            <div>
+                                <h3 class="h6 mb-0">Sunrise Flow</h3>
+                                <small class="text-muted">(pentru nivel intermediar / dinamic)</small>
+                            </div>
+                            <span class="badge rounded-pill text-nowrap text-bg-danger">Ofertă specială</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text small">O clasă de dimineață cu tranziții fluide și un ritm susținut, care îți solicită musculatura și îți dă energie — recomandată celor care au deja o bază în yoga sau își doresc o practică activă.</p>
+                            <p class="fw-bold mb-0">75 min · 60 lei / ședință</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="imagini/yoga-relaxare.jpg" class="card-img-top object-fit-cover" style="height: 220px;" alt="Persoană relaxată pe un covor de fitness">
+                        <div class="card-header d-flex flex-wrap justify-content-between align-items-start gap-2">
+                            <div>
+                                <h3 class="h6 mb-0">Moonlight Yin</h3>
+                                <small class="text-muted">(pentru relaxare profundă &amp; mobilitate, toate nivelurile)</small>
+                            </div>
+                            <span class="badge rounded-pill text-nowrap text-bg-warning">Ultimele 2 locuri</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text small">O clasă de seară cu posturi statice, menținute câteva minute, axată pe detensionare și mobilitate — potrivită pentru orice nivel, indiferent dacă vrei să completezi antrenamentele intense sau să te relaxezi la finalul zilei.</p>
+                            <p class="fw-bold mb-0">75 min · 55 lei / ședință</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section id="filosofie" class="py-5 overflow-hidden">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+
+               
+                <div class="col-lg-6">
+                    <div class="colaj position-relative">
+                        <div class="cerc-decor position-absolute"></div>
+
+                        <img src="imagini/yoga-meditation.jpg" class="poza-arcada position-absolute top-0 start-0 object-fit-cover" alt="Persoană care meditează într-o poziție șezută, în liniște">
+
+                        <img src="imagini/yoga-breath.jpg" class="poza-cerc position-absolute bottom-0 end-0 rounded-circle border border-5 border-white object-fit-cover" alt="Silueta unei persoane care meditează în poziția lotus, pe un fundal colorat în roz și mov">
+
+                        <span class="badge rounded-pill text-bg-danger position-absolute top-0 end-0 mt-4 me-2 fs-6">呼吸 · KOKYŪ</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <p class="text-uppercase fw-bold small mb-2">Filosofia yoga</p>
+                    <h2 class="mb-3">Un drum vechi de mii de ani</h2>
+                    <p>Yoga s-a născut în India, iar cuvântul vine din sanscrită și înseamnă „unire”. Nu e doar un set de poziții, ci o artă de a trăi cu atenție, în acord cu propriul corp și cu propria respirație.</p>
+
+                    <h3 class="h5 mt-4">Mai mult decât posturi</h3>
+                    <p>Textele clasice, printre care Yoga Sutras ale lui Patanjali, descriu opt trepte ale practicii: reguli de purtare față de ceilalți și față de tine, posturile (asana), controlul respirației (pranayama), retragerea atenției spre interior, concentrarea, meditația și, în final, liniștea deplină. Posturile sunt doar una dintre ele.</p>
+
+                    <h3 class="h5 mt-4">De la India la Japonia</h3>
+                    <p>Odată cu budismul, care a plecat din India și a ajuns prin China în Japonia, a călătorit și tradiția meditației. Din ea s-a dezvoltat zen-ul, cu zazen-ul, meditația șezută, și cu ideea de kokyū (呼吸), respirația ca punte între corp și minte.</p>
+
+                    <h3 class="h5 mt-4">Ce păstrăm noi</h3>
+                    <p class="mb-0">La Kokyū Studio îmbinăm cele două culturi: rigoarea și bogăția yoga din India cu simplitatea și calmul din Japonia. Fiecare clasă începe cu o respirație și se încheie cu un moment de liniște, un „ma”, adică pauza care dă sens mișcării.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section id="program" class="py-5">
+        <div class="container">
+
+            <h2 class="text-center mb-2">Program săptămânal</h2>
+            <p class="text-center mx-auto mb-5" style="max-width: 600px;">Alege ziua și ora care ți se potrivesc. Clasele de dimineață și cele de seară se țin de luni până sâmbătă, în grupuri de maximum 12 persoane.</p>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="h5 mb-0">Luni</h3>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">
+                                <span class="fw-bold">08:00</span><br>Sunrise Flow
+                            </li>
+                            <li class="list-group-item">
+                                <span class="fw-bold">18:30</span><br>Soft Hatha
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="h5 mb-0">Miercuri</h3>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">
+                                <span class="fw-bold">08:00</span><br>Sunrise Flow
+                            </li>
+                            <li class="list-group-item">
+                                <span class="fw-bold">20:00</span><br>Moonlight Yin
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="h5 mb-0">Vineri</h3>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">
+                                <span class="fw-bold">08:00</span><br>Soft Hatha
+                            </li>
+                            <li class="list-group-item">
+                                <span class="fw-bold">20:00</span><br>Moonlight Yin
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="h5 mb-0">Sâmbătă</h3>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">
+                                <span class="fw-bold">10:00</span><br>Sunrise Flow
+                            </li>
+                            <li class="list-group-item">
+                                <span class="fw-bold">12:00</span><br>Soft Hatha
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="text-center small mt-4 mb-0">Durata: Soft Hatha 60 min, Sunrise Flow și Moonlight Yin 75 min.</p>
+
+        </div>
+    </section>
+    <footer id="contact" class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                <div class="col">
+                    <h2 class="h5 mb-3">Kokyū Studio</h2>
+                    <p class="small mb-0">Sală de yoga în Cluj-Napoca, inspirată de tradiția indiană și de calmul zen din Japonia. Prima ședință de probă este gratuită.</p>
+                </div>
+
+                <div class="col">
+                    <h2 class="h5 mb-3">Contact</h2>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Str. Jean Jacques Rousseau</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2" aria-hidden="true"></i><a href="tel:+40749187678" class="text-white text-decoration-none">0749187678</a></li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:contact@kokyustudio.ro" class="text-white text-decoration-none">contact@kokyustudio.ro</a></li>
+                        <li><i class="bi bi-clock me-2" aria-hidden="true"></i>Luni – Sâmbătă, 08:00 – 22:00</li>
+                    </ul>
+                </div>
+
+                <div class="col">
+                    <h2 class="h5 mb-3">Urmărește-ne</h2>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="https://www.facebook.com/" class="text-white" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com/" class="text-white" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.youtube.com/" class="text-white" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="my-4">
+            <p class="text-center small mb-0">© 2026 Kokyū Studio. Toate drepturile rezervate.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous">
+    </script>
+</body>
+
+</html>
